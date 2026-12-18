@@ -18,7 +18,7 @@ Bộ khởi động cho sinh viên và Intern Dev học phát triển trên nề
 
 ## Bắt đầu nhanh
 
-1. Cài platform 1C:Enterprise 8.3 (**bản nào cũng được**; lộ trình 1C:Jet dùng **8.3.25**), Git, VS Code, tài khoản Claude — chi tiết: [docs/01-cai-dat.md](docs/01-cai-dat.md).
+1. Cài platform 1C:Enterprise 8.3 (**bản nào cũng được**; lộ trình 1C:Jet dùng **8.3.25**), Git, VS Code, tài khoản Claude — chi tiết: [docs/01-cai-dat.md](docs/01-cai-dat.md). Chưa có gói Claude trả phí: dùng OpenCode với mô hình miễn phí theo [docs/08-opencode.md](docs/08-opencode.md).
 2. Tải repo này về: `git clone <link-repo> my-1c-project` (hoặc *Code → Download ZIP*), mở thư mục bằng VS Code, đồng ý cài các extension được gợi ý.
 3. Mở Terminal trong VS Code (`` Ctrl+` ``) và chạy **doctor** để tạo `1c.env` và kiểm tra máy:
    - Windows: `scripts\windows\doctor.cmd`
@@ -54,6 +54,7 @@ Chạy bằng **Terminal → Run Task…** (chọn mục bắt đầu bằng `1C
 - [04 — Debug nâng cao bằng breakpoint trong VS Code](docs/04-debug-nang-cao.md)
 - [05 — Xử lý sự cố](docs/05-xu-ly-su-co.md)
 - [07 — Dùng Google Antigravity thay cho VS Code](docs/07-antigravity.md) — agent Gemini/Claude có sẵn, skill trong `.agents/skills`
+- [08 — Dùng OpenCode với mô hình miễn phí thay cho Claude Code](docs/08-opencode.md) — không cần gói Claude trả phí; đọc kỹ mục dữ liệu trước khi dùng
 - [06 — Làm việc nhóm qua Git](docs/06-lam-viec-nhom.md) — chung phiên bản platform, chia việc, xử lý xung đột
 
 ## Cấu trúc thư mục
@@ -61,7 +62,7 @@ Chạy bằng **Terminal → Run Task…** (chọn mục bắt đầu bằng `1C
 ```
 .
 ├── CLAUDE.md                  # Hướng dẫn cho Claude khi làm việc trong dự án này
-├── AGENTS.md                  # Cùng nội dung, cho Antigravity / Gemini và các agent khác
+├── AGENTS.md                  # Cùng nội dung, cho OpenCode, Antigravity / Gemini và các agent khác
 ├── .claude/
 │   ├── settings.json          # Quyền của Claude: được tự chạy check/dump, phải hỏi trước khi apply
 │   └── skills/                # Skill 1c-dev-mentor-student (cài từ ZIP, không lên Git)

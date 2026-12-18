@@ -49,7 +49,7 @@ git config --global user.email "email@cua.ban"
 
 ## Bước 4. Tài khoản Claude
 
-Claude Code cần tài khoản Claude **trả phí** (Pro trở lên) hoặc tài khoản Claude Console; gói miễn phí không dùng được Claude Code. Hỏi giảng viên nếu lớp có tài khoản chung hoặc phương án khác.
+Claude Code cần tài khoản Claude **trả phí** (Pro trở lên) hoặc tài khoản Claude Console; gói miễn phí không dùng được Claude Code. Hỏi giảng viên nếu lớp có tài khoản chung hoặc phương án khác. Không có gói trả phí: dùng OpenCode với mô hình miễn phí theo [08 — OpenCode](08-opencode.md), rồi quay lại bước 5.
 
 1. Bấm biểu tượng Claude ở thanh bên trái (hoặc góc trên bên phải của editor).
 2. Đăng nhập theo hướng dẫn trên trình duyệt.

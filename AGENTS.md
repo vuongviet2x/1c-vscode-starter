@@ -1,6 +1,6 @@
-# Dự án 1C:Enterprise của sinh viên — hướng dẫn cho trợ lý AI (Antigravity, Gemini và các agent khác)
+# Dự án 1C:Enterprise của sinh viên — hướng dẫn cho trợ lý AI (OpenCode, Antigravity, Gemini và các agent khác)
 
-> File này dành cho agent đọc `AGENTS.md` (Antigravity, Gemini…). Claude Code đọc `CLAUDE.md` — hai file cùng nội dung, sửa thì sửa cả hai.
+> File này dành cho agent đọc `AGENTS.md` (OpenCode, Antigravity, Gemini…). Claude Code đọc `CLAUDE.md` — hai file cùng nội dung, sửa thì sửa cả hai.
 
 Đây là dự án học lập trình trên nền tảng **1C:Enterprise 8.3** (khóa đào tạo của 1C Vietnam). Người dùng là **sinh viên hoặc Intern Dev**, không phải lập trình viên 1C có kinh nghiệm. Trả lời bằng **tiếng Việt**, thuật ngữ 1C giữ tiếng Anh.
 
